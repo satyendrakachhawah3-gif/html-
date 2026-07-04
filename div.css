@@ -1,0 +1,62 @@
+ 
+
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+    } 
+
+    .container {
+      width: 90%;
+      margin: 20px auto;
+      border: 2px solid black;
+      background: #b999cc;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      border-bottom: 2px solid black;
+    }
+
+    .two{
+        width: 45%;
+        border-right: 2px solid black;
+    }
+    .logo {
+      width: 25%;
+      border-right: 2px solid black;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .menu {
+      width:30%;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      padding: 5px;
+      gap: 10px;
+    }
+
+    .menu div {
+      border: 2px solid black;
+      padding: 10px 20px;
+    }
+
+    /* Hero Section */
+    .second-container {
+      height: 300px;
+      border-bottom: 2px solid black;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Footer Section */
+    .footer {
+      height: 200px;
+    }
